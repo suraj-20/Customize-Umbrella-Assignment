@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Umbrella Customizer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="customizer">
+      <main class="main-section">
+        <div class="preview-container">
+          <div class="umbrella-wrapper">
+            <img
+              id="umbrellaImage"
+              src="images/Pink umbrella.png"
+              alt="Umbrella"
+            />
+            <img id="logoPreview" alt="Logo Preview" />
+          </div>
+        </div>
+
+        <div class="controls">
+          <h1>Custom Umbrella</h1>
+
+          <h3 style="margin-top: 0">Select Umbrella Color</h3>
+          <div class="color-swatches">
+            <button
+              class="swatch pink"
+              data-color="pink"
+              data-img="images/Pink umbrella.png"
+            ></button>
+            <button
+              class="swatch blue"
+              data-color="blue"
+              data-img="images/Blue umbrella.png"
+            ></button>
+            <button
+              class="swatch yellow"
+              data-color="yellow"
+              data-img="images/Yellow umbrella.png"
+            ></button>
+          </div>
+
+          <div class="customize-button">
+            <p style="font-size: medium; color: black">
+              Customize your umbrella
+            </p>
+            <p>Upload a logo for an instant preview.</p>
+            <button id="uploadBtn" class="inputBtn">Upload Logo</button>
+            <input type="file" id="logoInput" accept="image/*" hidden />
+          </div>
+
+          <button id="downloadBtn">Download Preview (PNG)</button>
+        </div>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
